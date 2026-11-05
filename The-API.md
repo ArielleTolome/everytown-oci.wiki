@@ -1,6 +1,6 @@
 > Source: [`docs/technical-guide.md`](https://github.com/ArielleTolome/everytown-oci/blob/main/docs/technical-guide.md). Edit it there, then rebuild the wiki.
 
-Flask JSON API under `/api`. Sign-in is mocked: `demo` / `demo` (organization) and `staff` / `staff` (CSF staff). Every POST must be JSON (blocks cross-site form posts). "Owner" means the sign-in session that submitted the assessment.
+Flask JSON API under `/api`. Sign-in is mocked: `demo` / `demo` (organization), `showcase` / `showcase` (organization; `GET /api/meta` adds a `preset`, sample A's details with a made-up name, so the start page arrives filled in for presentations; a draft on the device is used only if it is the same organization, and each showcase sign-in clears the device draft, so the answer-style choice shows again) and `staff` / `staff` (CSF staff). Every POST must be JSON (blocks cross-site form posts). "Owner" means the sign-in session that submitted the assessment.
 
 | Route | Who | Purpose |
 |---|---|---|

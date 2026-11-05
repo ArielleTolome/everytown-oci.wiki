@@ -63,4 +63,4 @@ Everything in the app is synthetic and the login is mocked. Start with [Features
 
 ## About this wiki
 
-The wiki is built from the repository's own documents by [`scripts/build_wiki.py`](https://github.com/ArielleTolome/everytown-oci/blob/main/scripts/build_wiki.py) (this build: commit [`47810f5`](https://github.com/ArielleTolome/everytown-oci/commit/47810f5)). Each page names its source file at the top. To change a page, edit that file in the repository and rebuild the wiki; edits made here are overwritten. The repository [README](https://github.com/ArielleTolome/everytown-oci#readme) stays the short version.
+The wiki is built from the repository's own documents by [`scripts/build_wiki.py`](https://github.com/ArielleTolome/everytown-oci/blob/main/scripts/build_wiki.py) (this build: commit [`ffef090`](https://github.com/ArielleTolome/everytown-oci/commit/ffef090)). Each page names its source file at the top. To change a page, edit that file in the repository and rebuild the wiki; edits made here are overwritten. The repository [README](https://github.com/ArielleTolome/everytown-oci#readme) stays the short version.

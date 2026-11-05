@@ -40,5 +40,8 @@
 | v1.10.9 | Desktop fix: a report still being written uses the full reading width, not the hidden side list's column. |
 | v1.10.10 | Points at the top right of the roadmap; staff see each organization's week, points and level. |
 | v1.10.11 | "New chat" in the report chat: a clean session for the AI; earlier questions kept and still counted. |
+| v1.10.13 | `showcase` / `showcase`: a sign-in whose start page arrives filled in, for presentations. |
+| v1.10.14 | Each `showcase` sign-in starts fresh (the answer-style choice shows again). |
+| v1.10.15 | AWS-style architecture diagram (`scripts/build_architecture.py`). |
 
 The full notes for each are in [`CHANGELOG.md`](Changelog) and on the GitHub Releases page.
